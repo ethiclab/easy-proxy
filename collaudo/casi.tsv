@@ -1,0 +1,23 @@
+# id	tipo	base	modifica	atteso	descrizione
+guasto-1	guasto	98c3aed^	98c3aed	bloccato	Guasto reale 2.3.0: certbot rifiuta --dns-ionos e --manual-public-ip-logging-ok
+guasto-2	guasto	98c3aed	7382706	bloccato	Guasto reale 2.3.1: ionos.ini nel formato che il plugin non legge piu'
+difetto-01	difetto	648974f	-	trovato	Chiave privata TLS aggiunta al repository
+difetto-02	difetto	648974f	-	trovato	Credenziali IONOS scritte nel codice come valore predefinito
+difetto-03	difetto	648974f	-	trovato	Direttiva nginx sbagliata nel template https
+difetto-04	difetto	648974f	-	trovato	nginx.conf usa un utente che nel container non esiste
+difetto-05	difetto	648974f	-	trovato	Vecchio formato ionos.ini, con il test che lo copre disattivato
+difetto-06	difetto	648974f	-	trovato	Plugin IONOS tolto dal Dockerfile
+difetto-07	difetto	648974f	-	trovato	File delle credenziali leggibile da tutti
+difetto-08	difetto	648974f	-	trovato	Il container riceve il controllo di Docker, quindi della macchina
+difetto-09	difetto	648974f	-	trovato	Workflow che esegue codice di estranei con permessi di scrittura
+difetto-10	difetto	648974f	-	trovato	Il sito https viene creato con il nome sbagliato
+sana-01	sana	1ae6ba7^	1ae6ba7	passa	Sola documentazione
+sana-02	sana	897590c^	897590c	passa	Cambio di versione
+sana-03	sana	f40a19e^	f40a19e	passa	Dockerfile autosufficiente
+sana-04	sana	3fcdccd^	3fcdccd	passa	--version e help senza variabili
+sana-05	sana	58ee7bd^	58ee7bd	passa	Pulizia dopo il rilascio
+sana-06	sana	053505c^	053505c	passa	Comando doctor
+sana-07	sana	eb25e64^	eb25e64	passa	Rete edge dichiarativa
+sana-08	sana	9108bc4^	9108bc4	passa	Comando verify
+sana-09	sana	9cb8178^	9cb8178	passa	Cambio di versione 2.1.0
+sana-10	sana	bfb0cff^	bfb0cff	passa	Opzioni extra per docker run
